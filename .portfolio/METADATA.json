@@ -1,0 +1,116 @@
+{
+  "schema_version": "1.0",
+  "repository": {
+    "name": "docker-deploy",
+    "url": "https://github.com/mkokol-cc/docker-deploy",
+    "visibility": "PUBLIC",
+    "type": "infra-deploy",
+    "status": "inactivo",
+    "is_demo": false,
+    "created_at": "2024-06-19",
+    "last_activity": "2024-06-19",
+    "default_branch": "main"
+  },
+  "technical": {
+    "languages": [
+      "CSS",
+      "HTML",
+      "Java",
+      "SCSS",
+      "TypeScript"
+    ],
+    "frameworks": [
+      "Angular CLI workspace",
+      "Angular ^17.3.0",
+      "Spring Boot (Maven)",
+      "Spring Data JPA",
+      "Spring Security",
+      "Spring Web",
+      "TypeScript"
+    ],
+    "libraries": [
+      "Angular Material",
+      "Bean Validation (Jakarta Validation)",
+      "JJWT",
+      "RxJS",
+      "SweetAlert2",
+      "jsPDF"
+    ],
+    "databases": [
+      "H2",
+      "PostgreSQL"
+    ],
+    "architecture": [
+      "Capa de controladores (Spring MVC/REST)",
+      "Capa de repositorios (Spring Data)",
+      "Capa de servicios",
+      "Configuración de seguridad Spring Security",
+      "Despliegue multi-servicio con Docker Compose"
+    ],
+    "integrations": [],
+    "infrastructure": [
+      "Docker Compose"
+    ],
+    "testing_tools": [
+      "Pruebas Java (src/test)",
+      "Pruebas unitarias frontend (*.spec.ts)"
+    ],
+    "capabilities": [
+      "API REST",
+      "Autenticación JWT",
+      "Consumo HTTP desde frontend Angular",
+      "Filtro JWT por request",
+      "HTTP Interceptors (Angular)",
+      "Hashing de contraseñas",
+      "Persistencia ORM (JPA/Hibernate)",
+      "Route Guards (Angular)",
+      "Routing SPA",
+      "Seguridad aplicativa"
+    ]
+  },
+  "functional": {
+    "domain": "infraestructura/deploy",
+    "main_objective": "Proyecto infra-deploy en dominio infraestructura/deploy (objetivo inferido).",
+    "implemented_features": [
+      "Exposición de endpoints REST (evidencia: 31 mapeos detectados)",
+      "Capa de controladores backend (10 archivos)",
+      "Capa/servicios de lógica de negocio (21 archivos detectados)",
+      "Acceso a datos con repositorios Spring Data (8 archivos)",
+      "Interfaz frontend basada en componentes Angular (31 componentes)",
+      "Mecanismos de autenticación/autorización (indicios en código/config)",
+      "Presencia de pruebas automatizadas (59 archivos de test/spec)",
+      "Generación/exportación de PDF (indicio)",
+      "Manejo de archivos/uploads (indicio)"
+    ],
+    "partial_features": [],
+    "planned_features": []
+  },
+  "evaluation": {
+    "technical_complexity": 6,
+    "implementation_depth": 8,
+    "technical_quality": 7,
+    "professional_relevance": 5,
+    "portfolio_potential": 7,
+    "documentation_quality": 6,
+    "confidence": 8
+  },
+  "professional_profiles": [
+    "Backend Developer",
+    "Java Developer",
+    "Frontend Developer",
+    "Angular Developer",
+    "Full Stack Developer",
+    "DevOps/Deployment (básico)",
+    "QA Automation (básico)"
+  ],
+  "limitations": [
+    "Análisis basado en inspección remota por API de archivos clave (sin clonado ni ejecución); pueden existir módulos no cubiertos."
+  ],
+  "analysis": {
+    "date": "2026-12-09",
+    "version": 1,
+    "completeness": "alta (cobertura amplia de archivos clave)",
+    "files_inspected": 69,
+    "files_total": 2402
+  }
+}
